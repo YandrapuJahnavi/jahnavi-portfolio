@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jahnavi Yandrapu — Software Developer focused on Python, Django, SQL and full-stack application development." />
+  <meta name="theme-color" content="#080d1a" />
+  <title>Jahnavi Yandrapu | Python Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d1a;--surface:#101a2d;--surface2:#15223a;--text:#f1f5ff;--muted:#a5b1ca;--accent:#9ba8ff;--mint:#69e4c4;--line:rgba(205,219,255,.13);--max:1160px;--shadow:0 24px 70px rgba(0,0,0,.28)}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:88px}body{font-family:'DM Sans',sans-serif;color:var(--text);background:radial-gradient(ellipse at 78% -10%,rgba(105,116,255,.19),transparent 38%),radial-gradient(ellipse at 0% 48%,rgba(65,205,177,.07),transparent 32%),var(--bg);line-height:1.7}a{color:inherit;text-decoration:none}.container{width:min(var(--max),calc(100% - 44px));margin:auto}button{font:inherit}
+    header{position:sticky;top:0;z-index:50;background:rgba(8,13,26,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 1.25rem 'Space Grotesk',sans-serif;letter-spacing:-.05em}.brand span{color:var(--mint)}.nav-links{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:.92rem}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--mint)}.menu-toggle{display:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;padding:8px 12px;cursor:pointer}
+    .hero{min-height:660px;padding:94px 0 86px;display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(105,228,196,.25);background:rgba(105,228,196,.07);border-radius:99px;color:var(--mint);font-size:.82rem;font-weight:700;margin-bottom:24px}.pulse{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.13;letter-spacing:-.045em}h1{font-size:clamp(3rem,6.5vw,5.4rem);margin-bottom:22px}h1 .gradient{background:linear-gradient(100deg,var(--accent),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{max-width:650px;color:var(--muted);font-size:1.08rem;margin-bottom:30px}.actions,.social-links{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:12px;font-weight:700;font-size:.92rem;border:1px solid transparent;transition:transform .2s,background .2s,border-color .2s}.btn:hover{transform:translateY(-3px)}.btn-primary{color:#07151a;background:linear-gradient(110deg,var(--mint),#b3f4df)}.btn-secondary{border-color:var(--line);background:rgba(255,255,255,.035)}.btn-secondary:hover{background:var(--surface2);border-color:rgba(155,168,255,.4)}.social-links{margin-top:22px;color:var(--muted);font-size:.9rem}.social-links a:hover{color:var(--mint)}
+    .profile-wrap{position:relative;max-width:390px;margin-left:auto}.profile-glow{position:absolute;inset:8% -8%;background:linear-gradient(135deg,rgba(155,168,255,.22),rgba(105,228,196,.15));filter:blur(45px);border-radius:50%}.profile-card{position:relative;padding:17px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(25,39,67,.96),rgba(12,20,36,.96));box-shadow:var(--shadow);transform:rotate(2deg)}.profile-photo{width:100%;aspect-ratio:4/4.5;object-fit:cover;display:block;border-radius:20px;background:linear-gradient(145deg,#202d4b,#111a2d);border:1px solid var(--line)}.photo-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 5px 3px}.photo-caption strong{font:600 1.05rem 'Space Grotesk',sans-serif}.photo-caption span{font-size:.8rem;color:var(--mint)}.floating-note{position:absolute;left:-34px;bottom:70px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:#111c31;box-shadow:var(--shadow);font-size:.84rem;color:var(--muted);transform:rotate(-4deg)}.floating-note strong{color:var(--mint);display:block;font-size:1rem}
+    section{padding:88px 0}.section-head{margin-bottom:36px}.kicker{color:var(--mint);font-size:.74rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;margin-bottom:11px}.section-head h2{font-size:clamp(2rem,4vw,3.1rem)}.section-intro{max-width:690px;color:var(--muted);margin-top:14px}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.panel,.skill-card,.project-card,.edu-item,.cert-card{background:linear-gradient(145deg,rgba(17,27,47,.96),rgba(13,22,39,.96));border:1px solid var(--line);border-radius:20px}.panel{padding:29px}.panel h3{font-size:1.25rem;margin-bottom:13px}.panel p{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.fact{padding:14px;border-radius:12px;background:rgba(255,255,255,.035)}.fact small{display:block;color:var(--muted);font-size:.75rem}.fact strong{font-size:.92rem}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.skill-card{padding:23px}.skill-card h3{font-size:1.08rem;margin-bottom:15px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.82rem;color:#dce5ff;background:rgba(155,168,255,.09);border:1px solid rgba(155,168,255,.18);padding:6px 10px;border-radius:8px}
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:19px}.project-card{padding:27px;transition:transform .25s,border-color .25s,box-shadow .25s}.project-card:hover{transform:translateY(-6px);border-color:rgba(105,228,196,.38);box-shadow:var(--shadow)}.project-card.featured{grid-column:span 2}.project-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px}.project-icon{width:47px;height:47px;display:grid;place-items:center;border-radius:14px;color:var(--mint);background:rgba(105,228,196,.09);font-size:1.35rem}.project-card h3{font-size:1.35rem;margin-bottom:10px}.project-card p{color:var(--muted);font-size:.94rem}.project-card ul{padding-left:19px;margin:14px 0 19px;color:var(--muted);font-size:.9rem}.project-card li{margin:6px 0}.project-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.88rem;font-weight:700;color:var(--mint)}.project-links a:hover{text-decoration:underline}.project-note{font-size:.78rem!important;color:#8795b2!important;margin-top:12px}
+    .education-list{display:grid;gap:14px}.edu-item{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:23px}.edu-year{color:var(--mint);font-weight:700}.edu-item h3{font-size:1.1rem;margin-bottom:5px}.edu-item p{color:var(--muted);font-size:.92rem}.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cert-card{padding:22px;display:flex;gap:14px}.cert-mark{color:var(--mint);font-size:1.25rem}.cert-card h3{font-size:1rem;margin-bottom:5px}.cert-card p{color:var(--muted);font-size:.86rem}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:32px;padding:clamp(26px,5vw,52px);border:1px solid rgba(155,168,255,.28);background:linear-gradient(120deg,rgba(155,168,255,.12),rgba(105,228,196,.06));border-radius:25px}.contact-box h2{max-width:620px}.contact-box p{color:var(--muted);margin-top:12px}.contact-details{min-width:225px}.contact-details p+p{margin-top:12px}.contact-details a:hover{color:var(--mint)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:translateY(0)}.skip-link{position:absolute;left:-999px;top:10px;background:var(--mint);color:#07151a;padding:8px 12px;border-radius:8px}.skip-link:focus{left:10px;z-index:100}
+    @media(max-width:900px){.hero{grid-template-columns:1fr .75fr;gap:30px;min-height:590px}.profile-wrap{max-width:320px}.skills-grid{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:650px){.container{width:min(100% - 30px,var(--max))}nav{height:68px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 25px;background:#0c1528;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}.nav-links.open{display:flex}.hero{grid-template-columns:1fr;padding:65px 0 55px;min-height:auto;gap:42px}.hero-copy{font-size:1rem}.profile-wrap{width:min(82%,330px);margin:0 auto}.floating-note{left:-25px;bottom:62px}section{padding:65px 0}.about-grid,.skills-grid,.projects-grid,.cert-grid{grid-template-columns:1fr}.project-card.featured{grid-column:auto}.edu-item{grid-template-columns:1fr;gap:6px}.contact-box{padding:25px}.facts{grid-template-columns:1fr 1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <nav class="container" aria-label="Main navigation">
+    <a class="brand" href="#home">Jahnavi<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+  </nav>
+</header>
+<main id="main">
+  <div class="container hero" id="home">
+    <div class="reveal">
+      <div class="eyebrow"><span class="pulse"></span> B.Tech Graduate · 2026 · Open to opportunities</div>
+      <h1>Building useful<br>things with <span class="gradient">Python.</span></h1>
+      <p class="hero-copy">Hi, I'm <strong>Jahnavi Yandrapu</strong>, a 2026 B.Tech graduate with hands-on experience in Python, Django, MySQL and JavaScript through full-stack and database-driven projects. I am familiar with CRUD applications, authentication, relational database design and frontend-backend integration, and I am seeking an entry-level Python Developer or Python Full Stack Developer opportunity.</p>
+      <div class="actions"><a class="btn btn-primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="assets/Jahnavi_Yandrapu_Resume.pdf" download>Download resume ↓</a><a class="btn btn-secondary" href="#contact">Contact me</a></div>
+      <div class="social-links"><a href="https://github.com/YandrapuJahnavi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub ↗</a><span>·</span><a href="https://www.linkedin.com/in/jahnavi-yandrapu" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn ↗</a></div>
+    </div>
+    <div class="profile-wrap reveal">
+      <div class="profile-glow"></div>
+      <div class="profile-card"><img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Jahnavi Yandrapu" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"><div class="photo-placeholder" style="display:none;aspect-ratio:4/4.5;place-items:center;text-align:center;padding:25px;border-radius:20px;background:linear-gradient(145deg,#202d4b,#111a2d);color:#a5b1ca"><div><div style="font-size:3rem;margin-bottom:10px">＋</div><strong style="color:#f1f5ff">Add your profile photo</strong><p style="font-size:.82rem;margin-top:7px">Save your picture as <code>assets/profile.jpg</code></p></div></div><div class="photo-caption"><strong>Jahnavi Yandrapu</strong><span>Python Developer</span></div></div>
+      <div class="floating-note"><strong>8.04 / 10</strong>Graduation CGPA</div>
+    </div>
+  </div>
+
+  <section id="about"><div class="container">
+    <div class="section-head reveal"><div class="kicker">About me</div><h2>Curious mindset.<br>Practical problem solver.</h2><p class="section-intro">I’m a 2026 B.Tech graduate from Malla Reddy Engineering College, Hyderabad. I’m interested in building reliable software and continuously improving my development skills through hands-on projects.</p></div>
+    <div class="about-grid"><article class="panel reveal"><h3>My journey</h3><p>My academic and project experience has helped me develop a foundation in Python programming, relational databases and web development. I have worked on application features involving CRUD operations, database relationships, input validation and exception handling. I’m continuing to strengthen my skills in Django and full-stack development.</p></article>
+    <article class="panel reveal"><h3>Quick facts</h3><p>A snapshot of my academic background and career direction.</p><div class="facts"><div class="fact"><small>Qualification</small><strong>B.Tech</strong></div><div class="fact"><small>Graduation</small><strong>2026</strong></div><div class="fact"><small>CGPA</small><strong>8.04 / 10</strong></div><div class="fact"><small>Based in</small><strong>Hyderabad, India</strong></div></div></article></div>
+  </div></section>
+
+  <section id="skills"><div class="container">
+    <div class="section-head reveal"><div class="kicker">My toolkit</div><h2>Technical skills</h2><p class="section-intro">Technologies and concepts I have studied and used in my academic work and projects.</p></div>
+    <div class="skills-grid">
+      <article class="skill-card reveal"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">JavaScript (ES6+)</span></div></article>
+      <article class="skill-card reveal"><h3>Frontend</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">React.js</span></div></article>
+      <article class="skill-card reveal"><h3>Backend</h3><div class="tags"><span class="tag">Django</span><span class="tag">REST APIs</span></div></article>
+      <article class="skill-card reveal"><h3>Databases</h3><div class="tags"><span class="tag">SQL</span><span class="tag">MySQL</span></div></article>
+      <article class="skill-card reveal"><h3>Core concepts</h3><div class="tags"><span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span></div></article>
+      <article class="skill-card reveal"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="container">
+    <div class="section-head reveal"><div class="kicker">Selected work</div><h2>Projects</h2><p class="section-intro">A selection of projects that demonstrate my experience with application development, databases and academic research.</p></div>
+    <div class="projects-grid">
+      <article class="project-card featured reveal"><div class="project-top"><div class="project-icon">⌕</div><div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">React</span><span class="tag">MySQL</span></div></div><h3>Smart Lost &amp; Found Platform</h3><p>A web platform designed to help users report lost belongings and browse found-item listings, making it easier to connect an item with its owner.</p><ul><li>Developed a full-stack web application enabling users to report, manage and track lost and found items.</li><li>Implemented user registration, authentication and CRUD operations for lost and found item reports.</li><li>Integrated an item-matching mechanism to identify potential matches based on item details.</li><li>Connected the React.js frontend with Django backend APIs and MySQL database for data management.</li></ul><div class="project-links"><a href="#contact">Ask me about this project ↗</a></div><p class="project-note">Add your actual GitHub repository and live deployment URLs when ready.</p></article>
+      <article class="project-card reveal"><div class="project-top"><div class="project-icon">▤</div><div class="tags"><span class="tag">Python</span><span class="tag">MySQL</span></div></div><h3>Loan Management System</h3><p>A Python-based application to manage customer details, loan applications and payment records.</p><ul><li>Implemented CRUD operations with MySQL to maintain customer, loan and payment information.</li><li>Designed a relational database using primary keys, foreign keys, normalization and SQL joins.</li><li>Added input validation, exception handling and loan/payment calculations to improve data accuracy.</li></ul></article>
+      <article class="project-card reveal"><div class="project-top"><div class="project-icon">◈</div><div class="tags"><span class="tag">Deep Learning</span><span class="tag">Edge Computing</span></div></div><h3>Deep Learning for Edge Computing in Indian Smart Cities</h3><p>An academic project studying deep learning applications in edge computing environments for Indian smart-city solutions.</p><ul><li>Explored edge-based data processing approaches to reduce latency and improve response time.</li><li>Analyzed system architecture, performance considerations and deployment challenges.</li><li>Contributed to technical research and documentation.</li></ul></article>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="container">
+    <div class="section-head reveal"><div class="kicker">Academic background</div><h2>Education</h2></div>
+    <div class="education-list">
+      <article class="edu-item reveal"><div class="edu-year">2022 – 2026</div><div><h3>B.Tech in Information Technology</h3><p>Malla Reddy Engineering College, Hyderabad</p><p><strong>CGPA: 8.04 / 10</strong></p></div></article>
+      <article class="edu-item reveal"><div class="edu-year">Intermediate</div><div><h3>Sri Chaitanya Junior College</h3><p>Telangana State Board · <strong>925 / 1000</strong></p></div></article>
+      <article class="edu-item reveal"><div class="edu-year">Secondary</div><div><h3>CMR Model High School</h3><p>Telangana State Board · <strong>CGPA: 10</strong></p></div></article>
+    </div>
+  </div></section>
+
+  <section id="certifications"><div class="container">
+    <div class="section-head reveal"><div class="kicker">Learning & participation</div><h2>Certifications &amp; events</h2></div>
+    <div class="cert-grid"><article class="cert-card reveal"><div class="cert-mark">✦</div><div><h3>Innovation, Design and Entrepreneurship (IDE) Bootcamp</h3><p>Participant · Kerala · February 2025</p></div></article><article class="cert-card reveal"><div class="cert-mark">✦</div><div><h3>VISHESH Inter-College Project Expo</h3><p>Participant · October 2024</p></div></article></div>
+  </div></section>
+
+  <section id="contact"><div class="container"><div class="contact-box reveal"><div><div class="kicker">Let's connect</div><h2>Have an opportunity or want to collaborate?</h2><p>I’m looking forward to connecting with teams where I can contribute, learn and grow as a software developer.</p><div class="actions" style="margin-top:22px"><a class="btn btn-primary" href="mailto:yandrapujahnavi@gmail.com">Email me ↗</a><a class="btn btn-secondary" href="assets/Jahnavi_Yandrapu_Resume.pdf" download>Download resume ↓</a></div></div><div class="contact-details"><p><strong>Email</strong><br><a href="mailto:yandrapujahnavi@gmail.com">yandrapujahnavi@gmail.com</a></p><p><strong>Phone</strong><br><a href="tel:+919490226329">+91 9490226329</a></p><p><strong>Location</strong><br>Hyderabad, India</p></div></div></div></section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Jahnavi Yandrapu</span><span>Designed &amp; built with care · Python Developer Portfolio</span></div></footer>
+<script>
+  const toggle=document.querySelector('.menu-toggle');
+  const navLinks=document.querySelector('.nav-links');
+  toggle.addEventListener('click',()=>{const isOpen=navLinks.classList.toggle('open');toggle.setAttribute('aria-expanded',String(isOpen));toggle.textContent=isOpen?'✕':'☰';});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(element=>revealObserver.observe(element));
+</script>
+</body>
+</html>
